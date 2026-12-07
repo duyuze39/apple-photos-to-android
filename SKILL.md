@@ -3,7 +3,7 @@ name: apple-photos-to-android
 description: Convert and organize Apple Photos/iCloud media for Android (Standard Ultra HDR/Motion Photo, OPPO/ColorOS, or HONOR/MagicOS) using the `ap2a` deterministic batch runner. Use for Apple HDR gain maps, Live Photos, album folders, screenshots, capture-time naming, resumable parallel conversion, and independent audits. Not for inventing HDR, RAW development, arbitrary image editing, or guaranteed Apple round trips.
 ---
 
-# Apple Photos to Android (`ap2a`)
+# Apple Photos to Android (ap2a)
 
 Use the `ap2a` CLI directly rather than writing ad-hoc migration scripts during routine runs. The runner handles cataloging, `ContentIdentifier` pairing, collision-safe naming, routing, checkpoints, and independent verification.
 
