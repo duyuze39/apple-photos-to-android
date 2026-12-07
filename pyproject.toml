@@ -1,0 +1,81 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "apple-photos-to-android"
+version = "0.1.0"
+description = "Deterministic Apple Photos/iCloud migration and Apple HDR/Live Photo to Android Ultra HDR/Motion Photo converter."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Yuze DU" },
+]
+keywords = [
+    "apple-photos",
+    "live-photo",
+    "ultrahdr",
+    "motion-photo",
+    "android",
+    "oppo",
+    "coloros",
+    "honor",
+    "magicos",
+    "heic",
+    "gain-map",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Graphics :: Graphics Conversion",
+]
+dependencies = [
+    "numpy>=2.0",
+    "Pillow>=11.0",
+    "pillow-heif>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.8",
+]
+
+[project.scripts]
+ap2a = "apple_photos_to_android.cli:main"
+apple-photos-to-android = "apple_photos_to_android.cli:main"
+
+
+[project.urls]
+Homepage = "https://github.com/duyuze39/apple-photos-to-android"
+Repository = "https://github.com/duyuze39/apple-photos-to-android"
+Issues = "https://github.com/duyuze39/apple-photos-to-android/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/apple_photos_to_android"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+markers = [
+    "integration: tests requiring exiftool, ffmpeg, and libultrahdr ultrahdr_app",
+]

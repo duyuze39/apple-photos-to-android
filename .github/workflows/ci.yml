@@ -1,0 +1,79 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint-and-unit:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install package and dev tools
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+      - name: Lint with ruff
+        run: |
+          ruff check src tests
+          ruff format --check src tests
+      - name: Run unit tests
+        run: pytest -v -m "not integration"
+
+  integration-ubuntu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install FFmpeg and build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg build-essential cmake nasm ninja-build git perl curl make
+      - name: Install ExifTool 13.59
+        run: |
+          curl -fsSL https://github.com/exiftool/exiftool/archive/refs/tags/13.59.tar.gz -o /tmp/exiftool.tar.gz
+          mkdir -p /tmp/exiftool
+          tar -xzf /tmp/exiftool.tar.gz --strip-components=1 -C /tmp/exiftool
+          cd /tmp/exiftool && perl Makefile.PL && sudo make install
+      - name: Build libultrahdr v2.0.0
+        run: |
+          git clone --depth 1 --branch v2.0.0 https://github.com/google/libultrahdr.git /tmp/libultrahdr
+          cmake -G Ninja -S /tmp/libultrahdr -B /tmp/libultrahdr-build \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DBUILD_SHARED_LIBS=OFF \
+            -DUHDR_BUILD_DEPS=1 \
+            -DUHDR_BUILD_TESTS=0 \
+            -DUHDR_ENABLE_HEIF=OFF \
+            -DUHDR_ENABLE_AVIF=OFF \
+            -DUHDR_WRITE_XMP=ON \
+            -DUHDR_WRITE_ISO=ON
+          cmake --build /tmp/libultrahdr-build --target ultrahdr_app --parallel
+          UHDR_BIN="$(find /tmp/libultrahdr-build -type f -name ultrahdr_app -executable | head -n 1)"
+          test -n "$UHDR_BIN"
+          sudo install -m 0755 "$UHDR_BIN" /usr/local/bin/ultrahdr_app
+      - name: Install package and run full test suite
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+          ap2a doctor
+          pytest -v
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Docker image and verify doctor
+        run: |
+          docker build -t ap2a:ci .
+          docker run --rm ap2a:ci doctor
+          docker run --rm ap2a:ci profiles --json

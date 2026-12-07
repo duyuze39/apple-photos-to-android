@@ -1,0 +1,14 @@
+services:
+  ap2a:
+    build: .
+    image: apple-photos-to-android:latest
+    volumes:
+      # Mount your exported Apple Photos / iCloud folder strictly read-only
+      - ./sample_input:/data/input:ro
+      - ./work:/data/work
+      - ./output:/data/output
+    # Example command:
+    #   docker compose run --rm ap2a plan --input /data/input --work /data/work --output /data/output --target oppo
+    #   docker compose run --rm ap2a run --work /data/work --workers 4
+    #   docker compose run --rm ap2a audit --work /data/work
+    command: ["doctor"]
