@@ -2,9 +2,7 @@
 
 # Apple Photos to Android（ap2a）
 
-**想从 iPhone 换到安卓手机，但被几十上百 G 的相册迁移卡住？**
-
-**这次彻底解决。**
+**想从 iPhone 换到安卓手机，但被几十上百 G 的相册迁移卡住？这次彻底解决。**
 
 **无论是 Live 实况还是 HDR gainmap，甚至连相册分类都能完美迁移！**
 
@@ -17,7 +15,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-<img src="assets/banner-zh.png" width="880" alt="示意图：照片从库迁到手机。三个错落的标签：实况照片完美保留、HDR完美保留、相册分类完美保留。不是真实照片。">
+<img src="assets/banner-zh.png" width="880" alt="示意图：左边一个苹果，右边一个安卓机器人。照片从库迁到手机。三个错落的标签：实况照片完美保留、HDR完美保留、相册分类完美保留。不是真实照片。">
 
 </div>
 

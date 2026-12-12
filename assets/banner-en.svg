@@ -16,7 +16,23 @@
       <rect x="13" width="9" height="12" rx="1.6" fill="#24211e" opacity="0.42"/>
       <rect x="26" width="9" height="12" rx="1.6" fill="#24211e" opacity="0.18"/>
     </symbol>
+    <symbol id="android-robot" viewBox="0 0 100 122">
+      <line x1="34" y1="30" x2="22" y2="12" stroke="#3DDC84" stroke-width="5" stroke-linecap="round"/>
+      <line x1="66" y1="30" x2="78" y2="12" stroke="#3DDC84" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="20" cy="10" r="6" fill="#3DDC84"/>
+      <circle cx="80" cy="10" r="6" fill="#3DDC84"/>
+      <path d="M16 52 a34 34 0 0 1 68 0 v6 H16 z" fill="#3DDC84"/>
+      <circle cx="38" cy="44" r="4.5" fill="#f3f0e8"/>
+      <circle cx="62" cy="44" r="4.5" fill="#f3f0e8"/>
+      <rect x="16" y="60" width="68" height="34" rx="10" fill="#3DDC84"/>
+      <rect x="2" y="62" width="12" height="28" rx="6" fill="#3DDC84"/>
+      <rect x="86" y="62" width="12" height="28" rx="6" fill="#3DDC84"/>
+      <rect x="26" y="96" width="14" height="20" rx="7" fill="#3DDC84"/>
+      <rect x="60" y="96" width="14" height="20" rx="7" fill="#3DDC84"/>
+    </symbol>
   </defs>
+  <text x="86" y="196" text-anchor="middle" font-family="Noto Color Emoji" font-size="78">🍎</text>
+  <use href="#android-robot" x="1136" y="78" width="96" height="117"/>
 
   <!-- Library stack. Back prints are flat swatches; only the front print carries the marks. -->
   <g transform="translate(288,80) rotate(-8 85 110)" filter="url(#lift)">

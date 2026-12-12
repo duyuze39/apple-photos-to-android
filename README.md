@@ -2,9 +2,7 @@
 
 # Apple Photos to Android (ap2a)
 
-**Trying to switch from iPhone to Android, but stuck on tens or hundreds of gigabytes of photos?**
-
-**This time, it's solved.**
+**Trying to switch from iPhone to Android, but stuck on tens or hundreds of gigabytes of photos? This time, it's solved.**
 
 **Whether it's Live Photos or HDR gain maps, even the albums come over intact!**
 
@@ -17,7 +15,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-<img src="assets/banner-en.png" width="880" alt="Diagram: photos move from a library onto a phone. Three staggered tags: Live Photos kept, HDR kept, album categories kept. Not a photograph.">
+<img src="assets/banner-en.png" width="880" alt="Diagram: an apple on the left and an Android robot on the right. Photos move from a library onto a phone. Three staggered tags: Live Photos kept, HDR kept, album categories kept. Not a photograph.">
 
 </div>
 
