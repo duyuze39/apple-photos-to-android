@@ -2,7 +2,9 @@
 
 # Apple Photos to Android (ap2a)
 
-**From iPhone to Android, bring Live Photos and HDR with you as far as the phone allows.**
+**Trying to switch from iPhone to Android, but stuck on tens or hundreds of gigabytes of photos? This time, it's solved.**
+
+**Live Photos, HDR gain maps, even the albums you already sorted. They come over intact.**
 
 [简体中文](README.zh-CN.md) · **English**
 
@@ -19,12 +21,12 @@
 
 ## What it does
 
-- **A library or a folder.** Reads a `.photoslibrary`, an exported folder, or a manifest, and does not modify the source.
-- **HDR gain maps become Ultra HDR.** The gain map is converted. If the HDR data is missing, conversion stops instead of guessing a brightness.
-- **Live Photos become Motion Photos.** Profiles for standard Android, OPPO / ColorOS, and HONOR / MagicOS (experimental).
-- **Metadata and albums.** Capture time and EXIF come along. Photos are filed into `DCIM/` and `Pictures/` by album.
-- **Plan, run, audit.** Try a batch with `--limit`, resume a parallel run, then check hashes, containers, EXIF, and video streams on their own.
-- **Usable as an Agent Skill.** The root [`SKILL.md`](SKILL.md) tells an assistant to run `doctor → plan → run → audit`.
+- **The library can stay where it is.** No export of thousands of files first. A Photos library, a folder, or a manifest. The originals are not touched.
+- **HDR survives the switch.** On the Android gallery it is still HDR. A photo that never had HDR doesn't get a made-up one.
+- **Tap a Live Photo and it still moves.** On standard Android and OPPO, that's a Motion Photo. HONOR is still a trial: move a small batch before the rest.
+- **You don't re-sort the albums.** They show up in the groups you made. The dates come with them.
+- **Move a few dozen and look.** If the phone is happy with them, move the rest. Stop in the middle and pick up later. When the move is done, the files get checked.
+- **Rather not type the commands?** Hand [`SKILL.md`](SKILL.md) to an assistant that can read it. It checks the tools, tries a batch, runs the move, and checks the result.
 
 ## Quick start
 
