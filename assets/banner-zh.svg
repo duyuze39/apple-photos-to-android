@@ -65,7 +65,7 @@
     <circle cx="32" cy="33" r="12" fill="#15803d"/>
     <path d="M26 33.5 l4.2 4.2 l8.2-9" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="54" y="42" font-family="WenQuanYi Micro Hei, sans-serif">
-      <tspan font-size="28" font-weight="700" fill="#15803d">实况照片</tspan><tspan font-size="22" font-weight="400" fill="#1c1917">也能保留</tspan>
+      <tspan font-size="28" font-weight="700" fill="#15803d">实况照片</tspan><tspan font-size="22" font-weight="400" fill="#1c1917" dx="14">完美保留</tspan>
     </text>
   </g>
   <g transform="translate(470,424) rotate(5)" filter="url(#lift)">
@@ -73,7 +73,7 @@
     <circle cx="32" cy="33" r="12" fill="#15803d"/>
     <path d="M26 33.5 l4.2 4.2 l8.2-9" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="54" y="42" font-family="WenQuanYi Micro Hei, Inter, sans-serif">
-      <tspan font-size="28" font-weight="700" fill="#15803d">HDR</tspan><tspan font-size="22" font-weight="400" fill="#1c1917">也能保留</tspan>
+      <tspan font-size="28" font-weight="700" fill="#15803d">HDR</tspan><tspan font-size="22" font-weight="400" fill="#1c1917" dx="14">完美保留</tspan>
     </text>
   </g>
   <g transform="translate(748,360) rotate(-3)" filter="url(#lift)">
@@ -81,7 +81,7 @@
     <circle cx="32" cy="33" r="12" fill="#15803d"/>
     <path d="M26 33.5 l4.2 4.2 l8.2-9" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="54" y="42" font-family="WenQuanYi Micro Hei, sans-serif">
-      <tspan font-size="28" font-weight="700" fill="#15803d">相册分类</tspan><tspan font-size="22" font-weight="400" fill="#1c1917">也能保留</tspan>
+      <tspan font-size="28" font-weight="700" fill="#15803d">相册分类</tspan><tspan font-size="22" font-weight="400" fill="#1c1917" dx="14">完美保留</tspan>
     </text>
   </g>
 
