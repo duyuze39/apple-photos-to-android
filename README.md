@@ -21,12 +21,12 @@
 
 ## What it does
 
-- **Live Photos become Motion Photos.** On standard Android and OPPO they still play. HONOR / MagicOS stays experimental, so confirm a small batch on the phone first.
-- **HDR gain maps become Ultra HDR.** The Android gallery still shows the HDR. If a photo has no HDR data, conversion stops instead of inventing a brightness.
-- **Album categories are kept.** Photos that were in an album stay grouped that way. Capture dates stay with them.
-- **A Photos library can be the input.** A Mac Photos library (`.photoslibrary`), an exported folder, or a manifest. Source files are not modified.
-- **A migration can be tried, resumed, and checked.** `plan --limit` tries a small batch, `run` continues after a stop, and `audit` checks the result on its own.
-- **It can run as an Agent Skill.** [`SKILL.md`](SKILL.md) has an assistant check the tools, try a batch, run the migration, and check the result.
+- **Live Photos stay intact** On OPPO, HONOR, and standard Android, Live Photos are still there.
+- **HDR stays intact** On OPPO, HONOR, and standard Android, HDR is still there.
+- **Album categories become folders** Photos that were in an album are still stored in folders named after the album.
+- **Just hand it to an agent** [`SKILL.md`](SKILL.md) has an assistant check the environment, try a batch, run the migration, and check the result.
+- **Reads the Mac Photos library without changing it** It supports a `.photoslibrary`, an exported folder, or a manifest. Read-only, and it does not touch the source.
+- **Covered from the trial run through the check** `plan --limit` tries a small batch first, running `run` again after a stop continues it, and `audit` checks the result on its own.
 
 ## Quick start
 
@@ -135,6 +135,8 @@ What each file contains:
 | `standard` | Google Photos, Pixel, Samsung, generic Android | `IMG_YYYYMMDD_HHMMSS` | `standard` | Android Ultra HDR and Motion Photo 1.0 (`Camera:` namespace) |
 | `oppo` | OPPO / ColorOS / OnePlus (ProXDR and O-Live) | `IMGYYYYMMDDHHMMSS` | `calibrated` | `GCamera` and `OpCamera` XMP, raw `oplus_12913213696\0` UserComment, two-image Ultra HDR MPF |
 | `honor` | HONOR / MagicOS | `IMG_YYYYMMDD_HHMMSS` | `experimental` | Static Ultra HDR, an MP4, and a 60-byte `v2` LIVE footer. Audio and OS builds differ by phone |
+
+OPPO (Including OnePlus and Realme).
 
 `standard`, `calibrated`, and `experimental` are the words `ap2a profiles` prints. HONOR stays experimental.
 

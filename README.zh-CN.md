@@ -136,6 +136,8 @@ flowchart LR
 | `oppo` | OPPO / ColorOS / 一加（ProXDR 与 O-Live） | `IMGYYYYMMDDHHMMSS` | `calibrated` | `GCamera` 与 `OpCamera` XMP、原始的 `oplus_12913213696\0` UserComment、双图 Ultra HDR MPF |
 | `honor` | 荣耀 / MagicOS | `IMG_YYYYMMDD_HHMMSS` | `experimental` | 静态 Ultra HDR、MP4，以及 60 字节 `v2` LIVE 尾缀。声音和系统版本因手机而异 |
 
+OPPO（包括一加和真我）。
+
 `standard`、`calibrated`、`experimental` 就是 `ap2a profiles` 打印出来的状态。荣耀保持 experimental。
 
 配置是 Python 类，也可以用 entry point 做成第三方插件。小米 HyperOS、vivo OriginOS、三星 One UI 还没有内置配置。参见 [CONTRIBUTING.md](CONTRIBUTING.md)、[docs/format-and-fidelity.md](docs/format-and-fidelity.md) 和 [docs/compatibility.md](docs/compatibility.md)。
