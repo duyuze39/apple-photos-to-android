@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hook-zh-dark.png">
-  <img src="assets/hook-zh.png" width="860" alt="想从 iPhone 换到安卓手机，但被几十上百 G 的相册迁移卡住？这次彻底解决。无论是 Live 实况还是 HDR gainmap，甚至连相册分类都能完美迁移！">
+  <img src="assets/hook-zh.png" width="880" alt="想从 iPhone 换到安卓手机，但被几十上百 G 的相册迁移卡住？这次彻底解决。无论是 Live 实况还是 HDR gainmap，甚至连相册分类都能完美迁移！">
 </picture>
 
 **简体中文** · [English](README.md)

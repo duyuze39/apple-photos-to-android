@@ -60,23 +60,23 @@
     <line x1="648" y1="176" x2="778" y2="176"/>
     <polyline points="768,170.5 778,176 768,181.5"/>
   </g>
-  <g transform="translate(150,364) rotate(-6)" filter="url(#lift)">
-    <rect width="292" height="54" rx="27" fill="#f4fbf6" stroke="#8fcdb0"/>
-    <circle cx="30" cy="27" r="12" fill="#15803d"/>
-    <path d="M24 27.5 l4.2 4.2 l8.2-9" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="52" y="34" font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="650" fill="#1c1917">Live Photos kept</text>
+  <g transform="translate(140,356) rotate(-6)" filter="url(#lift)">
+    <rect width="300" height="58" rx="29" fill="#f4fbf6" stroke="#8fcdb0"/>
+    <circle cx="30" cy="29" r="12" fill="#15803d"/>
+    <path d="M24 29.5 l4.2 4.2 l8.2-9" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="52" y="37" font-family="Inter, Liberation Sans, sans-serif" font-size="22" font-weight="650" fill="#1c1917">Live Photos kept</text>
   </g>
-  <g transform="translate(490,428) rotate(6)" filter="url(#lift)">
-    <rect width="188" height="46" rx="23" fill="#f7fcf8" stroke="#b7dfc6"/>
-    <circle cx="26" cy="23" r="10" fill="#15803d"/>
-    <path d="M21 23.5 l3.4 3.4 l6.8-7.4" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="44" y="29" font-family="Inter, Liberation Sans, sans-serif" font-size="17" font-weight="650" fill="#1c1917">HDR kept</text>
+  <g transform="translate(470,428) rotate(6)" filter="url(#lift)">
+    <rect width="196" height="58" rx="29" fill="#f7fcf8" stroke="#b7dfc6"/>
+    <circle cx="30" cy="29" r="12" fill="#15803d"/>
+    <path d="M24 29.5 l4.2 4.2 l8.2-9" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="52" y="37" font-family="Inter, Liberation Sans, sans-serif" font-size="22" font-weight="650" fill="#1c1917">HDR kept</text>
   </g>
-  <g transform="translate(700,368) rotate(-3.5)" filter="url(#lift)">
-    <rect width="360" height="60" rx="30" fill="#eef8f2" stroke="#7ec49e"/>
-    <circle cx="32" cy="30" r="13" fill="#15803d"/>
-    <path d="M25.5 30.5 l4.6 4.6 l9-9.6" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="56" y="38" font-family="Inter, Liberation Sans, sans-serif" font-size="22" font-weight="650" fill="#1c1917">Album categories kept</text>
+  <g transform="translate(690,364) rotate(-3.5)" filter="url(#lift)">
+    <rect width="400" height="58" rx="29" fill="#eef8f2" stroke="#7ec49e"/>
+    <circle cx="30" cy="29" r="12" fill="#15803d"/>
+    <path d="M24 29.5 l4.2 4.2 l8.2-9" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="52" y="37" font-family="Inter, Liberation Sans, sans-serif" font-size="22" font-weight="650" fill="#1c1917">Album categories kept</text>
   </g>
 
   <!-- Generic handset. Equal insets, no vendor mark. -->

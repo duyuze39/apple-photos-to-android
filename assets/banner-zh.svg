@@ -60,23 +60,23 @@
     <line x1="648" y1="176" x2="778" y2="176"/>
     <polyline points="768,170.5 778,176 768,181.5"/>
   </g>
-  <g transform="translate(168,358) rotate(-6)" filter="url(#lift)">
-    <rect width="286" height="54" rx="27" fill="#f4fbf6" stroke="#8fcdb0"/>
-    <circle cx="30" cy="27" r="12" fill="#15803d"/>
-    <path d="M24 27.5 l4.2 4.2 l8.2-9" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="52" y="34" font-family="WenQuanYi Micro Hei, sans-serif" font-size="20" fill="#1c1917">实况照片也能保留</text>
+  <g transform="translate(156,352) rotate(-6)" filter="url(#lift)">
+    <rect width="292" height="58" rx="29" fill="#f4fbf6" stroke="#8fcdb0"/>
+    <circle cx="30" cy="29" r="12" fill="#15803d"/>
+    <path d="M24 29.5 l4.2 4.2 l8.2-9" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="52" y="37" font-family="WenQuanYi Micro Hei, sans-serif" font-size="22" fill="#1c1917">实况照片也能保留</text>
   </g>
-  <g transform="translate(500,430) rotate(5)" filter="url(#lift)">
-    <rect width="214" height="48" rx="24" fill="#f7fcf8" stroke="#b7dfc6"/>
-    <circle cx="26" cy="24" r="10" fill="#15803d"/>
-    <path d="M21 24.5 l3.4 3.4 l6.8-7.4" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="44" y="31" font-family="WenQuanYi Micro Hei, Inter, sans-serif" font-size="17" fill="#1c1917">HDR也能保留</text>
+  <g transform="translate(488,428) rotate(5)" filter="url(#lift)">
+    <rect width="248" height="58" rx="29" fill="#f7fcf8" stroke="#b7dfc6"/>
+    <circle cx="30" cy="29" r="12" fill="#15803d"/>
+    <path d="M24 29.5 l4.2 4.2 l8.2-9" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="52" y="37" font-family="WenQuanYi Micro Hei, Inter, sans-serif" font-size="22" fill="#1c1917">HDR也能保留</text>
   </g>
-  <g transform="translate(748,372) rotate(-3)" filter="url(#lift)">
-    <rect width="318" height="60" rx="30" fill="#eef8f2" stroke="#7ec49e"/>
-    <circle cx="32" cy="30" r="13" fill="#15803d"/>
-    <path d="M25.5 30.5 l4.6 4.6 l9-9.6" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="56" y="38" font-family="WenQuanYi Micro Hei, sans-serif" font-size="22" fill="#1c1917">相册分类也能保留</text>
+  <g transform="translate(760,366) rotate(-3)" filter="url(#lift)">
+    <rect width="300" height="58" rx="29" fill="#eef8f2" stroke="#7ec49e"/>
+    <circle cx="30" cy="29" r="12" fill="#15803d"/>
+    <path d="M24 29.5 l4.2 4.2 l8.2-9" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="52" y="37" font-family="WenQuanYi Micro Hei, sans-serif" font-size="22" fill="#1c1917">相册分类也能保留</text>
   </g>
 
   <!-- Generic handset. Equal insets, no vendor mark. -->

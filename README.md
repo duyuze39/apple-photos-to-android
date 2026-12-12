@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hook-en-dark.png">
-  <img src="assets/hook-en.png" width="860" alt="Trying to switch from iPhone to Android, but stuck on tens or hundreds of gigabytes of photos? This time, it's solved. Whether it's Live Photos or HDR gain maps, even the albums come over intact!">
+  <img src="assets/hook-en.png" width="880" alt="Trying to switch from iPhone to Android, but stuck on tens or hundreds of gigabytes of photos? This time, it's solved. Whether it's Live Photos or HDR gain maps, even the albums come over intact!">
 </picture>
 
 [简体中文](README.zh-CN.md) · **English**
