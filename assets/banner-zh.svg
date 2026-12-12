@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="448" viewBox="0 0 1280 448" role="img">
+  <title>Apple Photos to Android</title>
+  <desc>Diagram of an abstract photo stack moving onto a phone. Not a photograph, and not a vendor logo. The caption states the highlights for one language.</desc>
+  <rect width="1280" height="448" fill="#f3f0e8"/>
+  <rect x="0.5" y="0.5" width="1279" height="447" fill="none" stroke="#e3dacd"/>
+
+  <defs>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#24211e" flood-opacity="0.07"/>
+    </filter>
+    <filter id="lift-phone" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#24211e" flood-opacity="0.14"/>
+    </filter>
+    <symbol id="frames" viewBox="0 0 35 12">
+      <rect width="9" height="12" rx="1.6" fill="#24211e"/>
+      <rect x="13" width="9" height="12" rx="1.6" fill="#24211e" opacity="0.42"/>
+      <rect x="26" width="9" height="12" rx="1.6" fill="#24211e" opacity="0.18"/>
+    </symbol>
+  </defs>
+
+  <!-- Library stack. Back prints are flat swatches; only the front print carries the marks. -->
+  <g transform="translate(288,80) rotate(-8 85 110)" filter="url(#lift)">
+    <rect width="170" height="220" rx="16" fill="#efeae2" stroke="#e4dcd2"/>
+    <clipPath id="swatch-left">
+      <rect x="12" y="12" width="146" height="196" rx="8"/>
+    </clipPath>
+    <g clip-path="url(#swatch-left)">
+      <rect x="12" y="12" width="146" height="108" fill="#ddd4c6"/>
+      <rect x="12" y="120" width="146" height="88" fill="#c5ced6"/>
+    </g>
+  </g>
+
+  <g transform="translate(430,50) rotate(6 85 110)">
+    <rect width="170" height="220" rx="16" fill="#f6f1e8" stroke="#e4dcd2"/>
+    <clipPath id="swatch-right">
+      <rect x="12" y="12" width="146" height="196" rx="8"/>
+    </clipPath>
+    <g clip-path="url(#swatch-right)">
+      <rect x="12" y="12" width="146" height="108" fill="#e7d7c0"/>
+      <rect x="12" y="120" width="146" height="88" fill="#b9c4cf"/>
+    </g>
+  </g>
+
+  <g filter="url(#lift)">
+    <rect x="350" y="58" width="200" height="244" rx="18" fill="#fffcf8" stroke="#e5dcd0"/>
+    <clipPath id="swatch-front">
+      <rect x="364" y="72" width="172" height="216" rx="10"/>
+    </clipPath>
+    <g clip-path="url(#swatch-front)">
+      <rect x="364" y="72" width="172" height="119" fill="#e6c29a"/>
+      <rect x="364" y="191" width="172" height="97" fill="#6b7d90"/>
+    </g>
+    <rect x="380" y="250" width="52" height="22" rx="11" fill="#fffcf8"/>
+    <text x="406" y="265" text-anchor="middle" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="600" fill="#24211e" letter-spacing="0.12em">HDR</text>
+    <rect x="468" y="250" width="52" height="22" rx="11" fill="#fffcf8"/>
+    <use href="#frames" x="476.5" y="255" width="35" height="12"/>
+  </g>
+
+  <g fill="none" stroke="#8d7f70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="648" y1="176" x2="778" y2="176"/>
+    <polyline points="768,170.5 778,176 768,181.5"/>
+  </g>
+  <line x1="96" y1="356" x2="1184" y2="356" stroke="#e3dacd" stroke-width="1"/>
+  <text id="caption" x="640" y="412" text-anchor="middle" font-family="WenQuanYi Micro Hei, Noto Sans SC, sans-serif" font-size="32" font-weight="700" fill="#24211e">实况照片、HDR、相册分类，都会保留</text>
+
+  <!-- Generic handset. Equal insets, no vendor mark. -->
+  <g filter="url(#lift-phone)">
+    <rect x="832" y="32" width="176" height="296" rx="32" fill="#24211e"/>
+    <clipPath id="screen">
+      <rect x="846" y="46" width="148" height="268" rx="12"/>
+    </clipPath>
+    <g clip-path="url(#screen)">
+      <rect x="846" y="46" width="148" height="147" fill="#e6c29a"/>
+      <rect x="846" y="193" width="148" height="121" fill="#6b7d90"/>
+    </g>
+    <rect x="860" y="276" width="48" height="20" rx="10" fill="#fffcf8"/>
+    <text x="884" y="290" text-anchor="middle" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="10" font-weight="600" fill="#24211e" letter-spacing="0.12em">HDR</text>
+    <rect x="932" y="276" width="48" height="20" rx="10" fill="#fffcf8"/>
+    <use href="#frames" x="940" y="280.5" width="32" height="11"/>
+  </g>
+</svg>

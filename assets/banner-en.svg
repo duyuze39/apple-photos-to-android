@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="448" viewBox="0 0 1280 448" role="img">
   <title>Apple Photos to Android</title>
-  <desc>Original diagram: an abstract stack of prints marked HDR and motion, an arrow labeled plan, run, audit, and a generic phone frame with the same marks. Not a photograph, and not a vendor logo.</desc>
-  <rect width="1280" height="360" fill="#f3f0e8"/>
-  <rect x="0.5" y="0.5" width="1279" height="359" fill="none" stroke="#e3dacd"/>
+  <desc>Diagram of an abstract photo stack moving onto a phone. Not a photograph, and not a vendor logo. The caption states the highlights for one language.</desc>
+  <rect width="1280" height="448" fill="#f3f0e8"/>
+  <rect x="0.5" y="0.5" width="1279" height="447" fill="none" stroke="#e3dacd"/>
 
   <defs>
     <filter id="lift" x="-40%" y="-40%" width="180%" height="180%">
@@ -56,12 +56,12 @@
     <use href="#frames" x="476.5" y="255" width="35" height="12"/>
   </g>
 
-  <!-- The three commands, pointed at the phone. -->
   <g fill="none" stroke="#8d7f70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-    <line x1="648" y1="168" x2="778" y2="168"/>
-    <polyline points="768,162.5 778,168 768,173.5"/>
+    <line x1="648" y1="176" x2="778" y2="176"/>
+    <polyline points="768,170.5 778,176 768,181.5"/>
   </g>
-  <text x="713" y="198" text-anchor="middle" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="500" fill="#8d7f70" letter-spacing="0.08em">plan · run · audit</text>
+  <line x1="96" y1="356" x2="1184" y2="356" stroke="#e3dacd" stroke-width="1"/>
+  <text id="caption" x="640" y="412" text-anchor="middle" font-family="Inter, WenQuanYi Micro Hei, sans-serif" font-size="30" font-weight="700" fill="#24211e">Live Photos, HDR, and album categories are kept</text>
 
   <!-- Generic handset. Equal insets, no vendor mark. -->
   <g filter="url(#lift-phone)">

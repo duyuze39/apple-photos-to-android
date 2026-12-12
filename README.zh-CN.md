@@ -2,9 +2,9 @@
 
 # Apple Photos to Android（ap2a）
 
-**想从 iPhone 换到安卓手机，但被几十上百 G 的相册迁移卡住？这次彻底解决。**
+<img src="assets/hook-zh.png" width="820" alt="想从 iPhone 换到安卓手机，但被几十上百 G 的相册迁移卡住？这次彻底解决。">
 
-**从 iPhone 换到安卓，Live 实况、HDR gainmap，甚至连相册分类都能完美迁移！**
+**无论是 Live 实况还是 HDR gainmap，甚至连相册分类都能完美迁移！**
 
 **简体中文** · [English](README.md)
 
@@ -15,18 +15,18 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-<img src="assets/banner.png" width="880" alt="示意图：带 HDR 与动态标记的抽象照片叠，经过 plan、run、audit，进入同样带有这些标记的手机框。不是真实照片。">
+<img src="assets/banner-zh.png" width="880" alt="示意图：照片从库迁到手机。实况照片、HDR、相册分类，都会保留。不是真实照片。">
 
 </div>
 
 ## 它能做什么
 
-- **图库在 Mac 上，就直接读。** 不用先导出成几千个文件。「照片」图库、一个文件夹，或一份清单，都行。原片不会被改。
-- **HDR 换机不会被洗掉。** 到安卓相册里，它还是 HDR。这张照片本来就没有 HDR 的，不会硬做一张。
-- **实况点开还会动。** 标准安卓和 OPPO 上就是动态照片。荣耀还在试验，先搬一小批，别一次全上。
-- **相册不用重新分。** 你怎么归的类，过去还是那些相册。拍摄日期也在。
-- **先搬几十张看看。** 手机里看着没问题，再搬剩下的。中途停了就接着搬，搬完再对一次。
-- **不想敲命令，就叫助手。** 把 [`SKILL.md`](SKILL.md) 给能读它的 AI。检查、试搬、正式搬、核对，让它跑。
+- **实况照片会转成动态照片。** 在标准安卓和 OPPO 上，点开仍然会动。荣耀 / MagicOS 仍是实验性的，先小批量在手机上确认。
+- **HDR gain map 会转成 Ultra HDR。** 换到安卓相册后，HDR 还在。照片里没有这份数据时，转换会停止，不会编造亮度。
+- **相册分类会保留。** 原来在相册里的照片，仍按相册分开存放。拍摄时间也保留。
+- **照片图库可以直接作为输入。** 支持 Mac 上的「照片」图库（`.photoslibrary`）、已经导出的文件夹，或一份清单。源文件不会被修改。
+- **可以试跑、续跑，并单独核对。** `plan --limit` 先跑一小批，中断后再次 `run` 会接着跑，`audit` 再单独检查结果。
+- **可以作为 Agent Skill 使用。** [`SKILL.md`](SKILL.md) 让助手检查环境、试跑、迁移，再核对结果。
 
 ## 快速上手
 

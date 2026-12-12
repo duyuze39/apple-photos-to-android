@@ -2,9 +2,9 @@
 
 # Apple Photos to Android (ap2a)
 
-**Trying to switch from iPhone to Android, but stuck on tens or hundreds of gigabytes of photos? This time, it's solved.**
+<img src="assets/hook-en.png" width="820" alt="Trying to switch from iPhone to Android, but stuck on tens or hundreds of gigabytes of photos? This time, it's solved.">
 
-**Live Photos, HDR gain maps, even the albums you already sorted. They come over intact.**
+**Whether it's Live Photos or HDR gain maps, even the albums come over intact!**
 
 [简体中文](README.zh-CN.md) · **English**
 
@@ -15,18 +15,18 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-<img src="assets/banner.png" width="880" alt="Diagram: an abstract stack of prints with HDR and motion marks, then plan, run, and audit, then a phone frame with the same marks. Not a photograph.">
+<img src="assets/banner-en.png" width="880" alt="Diagram: photos move from a library onto a phone. Live Photos, HDR, and album categories are kept. Not a photograph.">
 
 </div>
 
 ## What it does
 
-- **The library can stay where it is.** No export of thousands of files first. A Photos library, a folder, or a manifest. The originals are not touched.
-- **HDR survives the switch.** On the Android gallery it is still HDR. A photo that never had HDR doesn't get a made-up one.
-- **Tap a Live Photo and it still moves.** On standard Android and OPPO, that's a Motion Photo. HONOR is still a trial: move a small batch before the rest.
-- **You don't re-sort the albums.** They show up in the groups you made. The dates come with them.
-- **Move a few dozen and look.** If the phone is happy with them, move the rest. Stop in the middle and pick up later. When the move is done, the files get checked.
-- **Rather not type the commands?** Hand [`SKILL.md`](SKILL.md) to an assistant that can read it. It checks the tools, tries a batch, runs the move, and checks the result.
+- **Live Photos become Motion Photos.** On standard Android and OPPO they still play. HONOR / MagicOS stays experimental, so confirm a small batch on the phone first.
+- **HDR gain maps become Ultra HDR.** The Android gallery still shows the HDR. If a photo has no HDR data, conversion stops instead of inventing a brightness.
+- **Album categories are kept.** Photos that were in an album stay grouped that way. Capture dates stay with them.
+- **A Photos library can be the input.** A Mac Photos library (`.photoslibrary`), an exported folder, or a manifest. Source files are not modified.
+- **A migration can be tried, resumed, and checked.** `plan --limit` tries a small batch, `run` continues after a stop, and `audit` checks the result on its own.
+- **It can run as an Agent Skill.** [`SKILL.md`](SKILL.md) has an assistant check the tools, try a batch, run the migration, and check the result.
 
 ## Quick start
 
