@@ -2,9 +2,10 @@
 
 # Apple Photos to Android (ap2a)
 
-<img src="assets/hook-en.png" width="820" alt="Trying to switch from iPhone to Android, but stuck on tens or hundreds of gigabytes of photos? This time, it's solved.">
-
-**Whether it's Live Photos or HDR gain maps, even the albums come over intact!**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hook-en-dark.png">
+  <img src="assets/hook-en.png" width="860" alt="Trying to switch from iPhone to Android, but stuck on tens or hundreds of gigabytes of photos? This time, it's solved. Whether it's Live Photos or HDR gain maps, even the albums come over intact!">
+</picture>
 
 [简体中文](README.zh-CN.md) · **English**
 
@@ -15,7 +16,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-<img src="assets/banner-en.png" width="880" alt="Diagram: photos move from a library onto a phone. Live Photos, HDR, and album categories are kept. Not a photograph.">
+<img src="assets/banner-en.png" width="880" alt="Diagram: photos move from a library onto a phone. Three staggered tags: Live Photos kept, HDR kept, album categories kept. Not a photograph.">
 
 </div>
 
