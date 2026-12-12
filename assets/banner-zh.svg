@@ -110,15 +110,15 @@
   <g filter="url(#lift-phone)">
     <rect x="832" y="32" width="176" height="296" rx="32" fill="#24211e"/>
     <clipPath id="screen">
-      <rect x="846" y="46" width="148" height="268" rx="12"/>
+      <rect x="838" y="38" width="164" height="284" rx="26"/>
     </clipPath>
     <g clip-path="url(#screen)">
-      <rect x="846" y="46" width="148" height="147" fill="#e6c29a"/>
-      <rect x="846" y="193" width="148" height="121" fill="#6b7d90"/>
+      <rect x="838" y="38" width="164" height="156" fill="#e6c29a"/>
+      <rect x="838" y="194" width="164" height="128" fill="#6b7d90"/>
     </g>
-    <rect x="860" y="276" width="48" height="20" rx="10" fill="#fffcf8"/>
-    <text x="884" y="290" text-anchor="middle" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="10" font-weight="600" fill="#24211e" letter-spacing="0.12em">HDR</text>
-    <rect x="932" y="276" width="48" height="20" rx="10" fill="#fffcf8"/>
-    <use href="#frames" x="940" y="280.5" width="32" height="11"/>
+    <rect x="852" y="284" width="48" height="20" rx="10" fill="#fffcf8"/>
+    <text x="876" y="298" text-anchor="middle" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="10" font-weight="600" fill="#24211e" letter-spacing="0.12em">HDR</text>
+    <rect x="940" y="284" width="48" height="20" rx="10" fill="#fffcf8"/>
+    <use href="#frames" x="948" y="288.5" width="32" height="11"/>
   </g>
 </svg>
