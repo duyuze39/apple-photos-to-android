@@ -17,8 +17,8 @@
       <rect x="26" width="9" height="12" rx="1.6" fill="#24211e" opacity="0.18"/>
     </symbol>
   </defs>
-  <text x="86" y="196" text-anchor="middle" font-family="Noto Color Emoji" font-size="78">🍎</text>
-  <svg x="1124" y="64" width="108" height="127" viewBox="-147 -70 294 345" aria-hidden="true">
+  <text x="200" y="198" text-anchor="middle" font-family="Noto Color Emoji" font-size="78">🍎</text>
+  <svg x="1044" y="116" width="108" height="127" viewBox="-147 -70 294 345" aria-hidden="true">
     <g fill="#a4c639">
       <use stroke-width="14.4" href="#robot-b" stroke="#FFF"/>
       <use href="#robot-a" transform="scale(-1,1)"/>
