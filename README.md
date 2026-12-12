@@ -136,6 +136,8 @@ What each file contains:
 | `oppo` | OPPO / ColorOS / OnePlus (ProXDR and O-Live) | `IMGYYYYMMDDHHMMSS` | `calibrated` | `GCamera` and `OpCamera` XMP, raw `oplus_12913213696\0` UserComment, two-image Ultra HDR MPF |
 | `honor` | HONOR / MagicOS | `IMG_YYYYMMDD_HHMMSS` | `experimental` | Static Ultra HDR, an MP4, and a 60-byte `v2` LIVE footer. Audio and OS builds differ by phone |
 
+OPPO (Including OnePlus and Realme).
+
 `standard`, `calibrated`, and `experimental` are the words `ap2a profiles` prints. HONOR stays experimental.
 
 Profiles are Python classes, or third-party plugins via entry points. Xiaomi HyperOS, vivo OriginOS, and Samsung One UI are not built-in profiles. See [CONTRIBUTING.md](CONTRIBUTING.md), [docs/format-and-fidelity.md](docs/format-and-fidelity.md), and [docs/compatibility.md](docs/compatibility.md).
